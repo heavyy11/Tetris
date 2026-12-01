@@ -48,6 +48,7 @@ public class LoginPanel extends JPanel {
         title.setFont(new Font("Arial", Font.BOLD, 22));
 
         JPanel inputPanel = new JPanel(new GridLayout(2, 2, 10, 10));
+        inputPanel.setPreferredSize(new Dimension(300, 70));
 
         usernameField = new JTextField(15);
         passwordField = new JPasswordField(15);
@@ -67,7 +68,10 @@ public class LoginPanel extends JPanel {
         buttonPanel.add(registerButton);
 
         panel.add(title, BorderLayout.NORTH);
-        panel.add(inputPanel, BorderLayout.CENTER);
+        JPanel centerPanel = new JPanel(new GridBagLayout());
+        centerPanel.add(inputPanel);
+
+        panel.add(centerPanel, BorderLayout.CENTER);
         panel.add(buttonPanel, BorderLayout.SOUTH);
 
         loginButton.addActionListener(e -> {
@@ -134,6 +138,7 @@ public class LoginPanel extends JPanel {
         title.setFont(new Font("Arial", Font.BOLD, 22));
 
         JPanel inputPanel = new JPanel(new GridLayout(3, 2, 10, 10));
+        inputPanel.setPreferredSize(new Dimension(300, 100));
 
         registerUsernameField = new JTextField(15);
         registerPasswordField = new JPasswordField(15);
@@ -157,7 +162,10 @@ public class LoginPanel extends JPanel {
         buttonPanel.add(backButton);
 
         panel.add(title, BorderLayout.NORTH);
-        panel.add(inputPanel, BorderLayout.CENTER);
+        JPanel centerPanel = new JPanel(new GridBagLayout());
+        centerPanel.add(inputPanel);
+
+        panel.add(centerPanel, BorderLayout.CENTER);
         panel.add(buttonPanel, BorderLayout.SOUTH);
 
         registerButton.addActionListener(e -> {
